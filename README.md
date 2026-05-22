@@ -2,6 +2,10 @@
 
 Agentic RAG System using LangChain, LangGraph, and Gemini API
 
+Check our solution presentation [here](Methodology%20Presentation.pdf).
+
+Technical Report is available [here](observe_report.pdf).
+
 <div align="center">
   
 <h3>Demo Video</h3>
