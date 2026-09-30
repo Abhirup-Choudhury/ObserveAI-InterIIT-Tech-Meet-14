@@ -44,6 +44,7 @@ class ObserveAI:
             base_url="https://openrouter.ai/api/v1",
             temperature=0.0,
             max_completion_tokens=10000,
+            extra_body={"reasoning": {"enabled": False}},
         )
         # self.llm = ChatDeepSeek(
         #     model="deepseek/deepseek-v3.2",

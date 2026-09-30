@@ -1,0 +1,212 @@
+{
+  "General_Conversation": {
+    "user": [
+      "Greeting",
+      "Closing_Goodbye",
+      "Acknowledge_Confirm",
+      "Ask_for_Clarification",
+      "Hold/Wait"
+    ],
+    "agent": [
+      "Greeting_or_Introduction",
+      "Closing_or_Goodbye",
+      "Acknowledge_or_Confirm",
+      "Ask_for_Clarification",
+      "Place_on_Hold"
+    ]
+  },
+  "Billing & Refunds": {
+    "user": [
+      "Dispute_Charge",
+      "Request_Refund_Status",
+      "Threaten_Churn",
+      "Inquire_About_Billing_Discrepancies"
+    ],
+    "agent": [
+      "Explain_Charge",
+      "Process_Refund",
+      "Deny_Request_Policy",
+      "Investigate_Billing_Issue"
+    ]
+  },
+  "Insurance_Renewal": {
+    "user": [
+      "Inquire_About_Renewal_Options",
+      "Express_Concern_About_Costs",
+      "Request_Policy_Clarification"
+    ],
+    "agent": [
+      "Explain_Policy_Options",
+      "Discuss_Incentives",
+      "Clarify_Coverage_Limits"
+    ]
+  },
+  "Order_Delivery": {
+    "user": [
+      "Check_Delivery_Status",
+      "Complain_About_Delay",
+      "Request_Carrier_Info"
+    ],
+    "agent": [
+      "Provide_Delivery_Update",
+      "Offer_Carrier_Info",
+      "Apologize_for_Delays"
+    ]
+  },
+  "Flight_Booking": {
+    "user": [
+      "Request_Rebooking_Options",
+      "Inquire_About_Compensation",
+      "Express_Urgency"
+    ],
+    "agent": [
+      "Provide_Rebooking_Options",
+      "Offer_Compensation",
+      "Explain_Delay_Policies"
+    ]
+  },
+  "Service_Outage": {
+    "user": [
+      "Report_Outage",
+      "Ask_About_Resolution_Time",
+      "Compare_With_Competitors"
+    ],
+    "agent": [
+      "Provide_Outage_Info",
+      "Offer_Updates",
+      "Diagnose_Technical_Issues"
+    ]
+  },
+  "Cancellation_Policy": {
+    "user": [
+      "Inquire_About_Cancellation_Options",
+      "Ask_About_Reinstatement",
+      "Request_Policy_Clarification"
+    ],
+    "agent": [
+      "Explain_Cancellation_Policy",
+      "Discuss_Reinstatement",
+      "Clarify_Terms"
+    ]
+  },
+  "Loyalty_Program_Benefits": {
+    "user": [
+      "Inquire_About_Benefits",
+      "Ask_About_Tier_Perks",
+      "Compare_With_Competitors"
+    ],
+    "agent": [
+      "Explain_Loyalty_Tiers",
+      "Clarify_Benefits",
+      "Provide_Promo_Codes"
+    ]
+  },
+  "Hotel_Complaint": {
+    "user": [
+      "Report_Cleanliness_Issues",
+      "Compare_With_Competitors",
+      "Request_Resolution"
+    ],
+    "agent": [
+      "Apologize_for_Issues",
+      "Offer_Resolution",
+      "Investigate_Complaint"
+    ]
+  },
+  "Product_Defect_Resolution": {
+    "user": [
+      "Report_Defective_Item",
+      "Request_Replacement",
+      "Inquire_About_Return_Process"
+    ],
+    "agent": [
+      "Offer_Replacement/Refund",
+      "Provide_Return_Label",
+      "Expedite_Resolution"
+    ]
+  },
+  "Room_Upgrade": {
+    "user": [
+      "Request_Upgrade",
+      "Inquire_About_Pricing",
+      "Compare_With_Competitors"
+    ],
+    "agent": [
+      "Offer_Upgrade_Options",
+      "Explain_Loyalty_Benefits",
+      "Clarify_Eligibility"
+    ]
+  },
+  "Fraud_Reporting": {
+    "user": [
+      "Report_Suspected_Fraud",
+      "Request_Verification",
+      "Inquire_About_Investigation"
+    ],
+    "agent": [
+      "Verify_Identity",
+      "Initiate_Investigation",
+      "Provide_Security_Measures"
+    ]
+  },
+  "Insurance_Plan_Upgrade": {
+    "user": [
+      "Inquire_About_Upgrade_Options",
+      "Ask_About_Cost",
+      "Compare_With_Competitors"
+    ],
+    "agent": [
+      "Explain_Plan_Differences",
+      "Discuss_Premiums",
+      "Offer_Discounts"
+    ]
+  },
+  "Credit_Limit_Adjustment": {
+    "user": [
+      "Request_Credit_Limit_Increase",
+      "Question_Approval",
+      "Inquire_About_Policies"
+    ],
+    "agent": [
+      "Offer_Partial_Increase",
+      "Explain_Policies",
+      "Clarify_Eligibility"
+    ]
+  },
+  "Service_Switching": {
+    "user": [
+      "Express_Dissatisfaction",
+      "Inquire_About_Retention_Offers",
+      "Compare_With_Competitors"
+    ],
+    "agent": [
+      "Offer_Retention_Options",
+      "Discuss_Plan_Upgrades",
+      "Provide_Discounts"
+    ]
+  },
+  "Technical_Support": {
+    "user": [
+      "Report_Connectivity_Issues",
+      "Request_Troubleshooting",
+      "Inquire_About_Speeds"
+    ],
+    "agent": [
+      "Diagnose_Issue",
+      "Provide_Troubleshooting_Steps",
+      "Explain_Plan_Limits"
+    ]
+  },
+  "Booking_Error_Resolution": {
+    "user": [
+      "Report_Double_Booking",
+      "Request_Resolution",
+      "Inquire_About_Delays"
+    ],
+    "agent": [
+      "Investigate_Booking_Error",
+      "Offer_Resolution",
+      "Expedite_Fix"
+    ]
+  }
+}

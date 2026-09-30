@@ -16,8 +16,8 @@ class Config:
     # API Configuration
     GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
     OPEN_ROUTER_KEY: str = os.getenv("OPEN_ROUTER_KEY", "")
-    GEMINI_MODEL: str = "google/gemini-2.5-flash-lite"
-    DEEPSEEK_MODEL: str = "deepseek/deepseek-v3.2"
+    GEMINI_MODEL: str = "deepseek/deepseek-v4-flash-0731"
+    DEEPSEEK_MODEL: str = "deepseek/deepseek-v4-flash-0731"
     EMBEDDING_MODEL: str = "sentence-transformers/all-MiniLM-L6-v2"
     RERANKER_MODEL: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 
@@ -42,9 +42,9 @@ class Config:
     @classmethod
     def validate(cls) -> None:
         """Validate configuration"""
-        if not cls.GEMINI_API_KEY:
+        if not cls.GEMINI_API_KEY and not cls.OPEN_ROUTER_KEY:
             raise ValueError(
-                "GEMINI_API_KEY is not set. Please set it in .env file")
+                "OPEN_ROUTER_KEY / GEMINI_API_KEY is not set. Please set it in .env file")
 
         # Create required directories
         cls.LOGS_DIR.mkdir(parents=True, exist_ok=True)
